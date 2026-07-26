@@ -1,0 +1,5 @@
+services:
+  ia_engineer:
+    build: .
+    volumes:
+      - .:/app
